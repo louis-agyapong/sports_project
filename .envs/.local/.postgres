@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=sports_project
+POSTGRES_USER=ntdsdIZIlugWTHHwxpTZpAodfyWxOWyQ
+POSTGRES_PASSWORD=BiNDm1luvqGQoznghP82pGM9T6hRgdM9dMEq1alMjQfjBzacTZqCKeSW1Y1xmsho
